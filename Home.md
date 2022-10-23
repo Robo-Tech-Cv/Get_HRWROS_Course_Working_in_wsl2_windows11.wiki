@@ -8,8 +8,8 @@ To follow along this tutorial you need :
 * Ubuntu 18.04 installed on wsl ***(other ubuntu versions should work but it is not tested)***
 ***
 # Tutorial Contents: 
-## First Step (Creating the exactable file for the course terminal):
-goto page [Creating the exactable file for the course terminal]()
+## First Step (Creating the executable file for the course terminal):
+goto page [Creating the executable file for the course terminal](https://github.com/Robo-Tech-Cv/Get_HRWROS_Course_Working_in_wsl2_windows11/wiki/Creating-the-executable-file-for-the-course-terminal)
 
 
 
