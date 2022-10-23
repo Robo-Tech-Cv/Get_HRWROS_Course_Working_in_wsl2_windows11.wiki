@@ -26,7 +26,7 @@
 * Note: The variable for DISPLAY is based on the result of step 6.
 
 * Note: you may need to run this every time you restart wsl 
-`export LIBGL_ALWAYS_INDIRECT=1`
-`export DISPLAY=<the-ip-from-mobaxterm>`
+`$ export LIBGL_ALWAYS_INDIRECT=1`
+`$ export DISPLAY=<the-ip-from-mobaxterm>`
 
 That is it everything should work now 👍 
