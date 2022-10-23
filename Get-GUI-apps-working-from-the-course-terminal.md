@@ -20,9 +20,9 @@
 
 * This will generate a ~/.Xauthority file which is needed to run the GUI apps from the course environment terminal.
 
-6. type `$ echo "export LIBGL_ALWAYS_INDIRECT=1" >> ~/.bashrc`
+7. type `$ echo "export LIBGL_ALWAYS_INDIRECT=1" >> ~/.bashrc`
 
-7. type `$ echo "export DISPLAY=<the-ip-from-mobaxterm>" >> ~/.bashrc`
+8. type `$ echo "export DISPLAY=<the-ip-from-mobaxterm>" >> ~/.bashrc`
 * Note: The variable for DISPLAY is based on the result of step 6.
 
 That is it everything should work now 👍 
