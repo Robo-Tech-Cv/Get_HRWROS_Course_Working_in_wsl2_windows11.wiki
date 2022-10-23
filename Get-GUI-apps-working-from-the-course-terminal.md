@@ -1,4 +1,5 @@
-# Follow these steps in your wsl terminal
+# Get GUI apps working in the course terminal
+## Follow these steps in your wsl terminal
 1. Install OpenSSH server inside the Linux distro in WSL: `$ sudo apt install openssh-server`.
 
 2. Edit `$ nano /etc/ssh/sshd_config`. Ensure that "X11Forwarding yes" is enabled (or uncommented).
@@ -7,16 +8,21 @@
 
 4. Download MobaXterm from [Link](https://mobaxterm.mobatek.net/download.html) and install it on windows.
 
-5. 
+* once you open it, it should look something like this
+![](https://github.com/Robo-Tech-Cv/Get_HRWROS_Course_Working_in_wsl2_windows11/blob/main/mobaxterm.png)
 
-4. ssh into Linux distro in WSL2 with MobaXterm(a separate software) on the same computer. This will generate a ~/.Xauthority file.
+5. Double tap on your ubuntu18.04 machine.
 
-5. In the MobaXterm login "echo $DISPLAY" to determine the environmental variable.
+6. Type `$ echo $DISPLAY`.
 
-Back to WSL2, export these two variables in your terminal (perhaps, they can be added to a wrapper script)
+* It should look something like that
+![](https://github.com/Robo-Tech-Cv/Get_HRWROS_Course_Working_in_wsl2_windows11/blob/main/echo_display.png)
 
-export LIBGL_ALWAYS_INDIRECT=1
-export DISPLAY=localhost:10.0
-The variable for DISPLAY is based on the result of step 5.
+* This will generate a ~/.Xauthority file which is needed to run the GUI apps from the course environment terminal.
 
-The display of singularity should work now.
+6. type `$ echo "export LIBGL_ALWAYS_INDIRECT=1" >> ~/.bashrc`
+
+7. type `$ echo "export DISPLAY=<the-ip-from-mobaxterm>" >> ~/.bashrc`
+* Note: The variable for DISPLAY is based on the result of step 6.
+
+That is it everything should work now 👍 
